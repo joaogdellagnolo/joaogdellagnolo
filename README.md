@@ -1,16 +1,40 @@
-## Hi there 👋
+# João Guilherme Dell'Agnolo
 
-<!--
-**joaogdellagnolo/joaogdellagnolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student from Brazil 🇧🇷
 
-Here are some ideas to get you started:
+Currently working with:
+- APIs
+- SQL databases
+- CNAB integrations
+- automation systems
+- infrastructure support
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+- Python
+- SQL
+- JavaScript
+- C++
+- Docker
+- Git
+- Linux
+
+## Interests
+
+- Backend Development
+- Cloud Computing
+- System Integration
+- Automation
+- Software Engineering
+
+## Currently learning
+
+- FastAPI
+- PostgreSQL
+- AWS
+- Docker
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/joaogdellagnolo/
+- GitHub: https://github.com/joaogdellagnolo
